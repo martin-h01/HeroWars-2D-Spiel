@@ -22,6 +22,7 @@ public class GuiDriver extends Application {
 
   private static Logger log = LogManager.getLogger(GuiDriver.class);
 
+
   private final static int
       colIndex_0 = 0,
       colIndex_1 = 1;
