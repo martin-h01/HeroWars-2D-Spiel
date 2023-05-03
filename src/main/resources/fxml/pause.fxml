@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="456.0" prefWidth="641.0" stylesheets="@foo.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Controller">
+   <children>
+      <Button layoutX="81.0" layoutY="202.0" mnemonicParsing="false" onAction="#switchLvl1" text="Resume " />
+      <Button layoutX="282.0" layoutY="202.0" mnemonicParsing="false" onAction="#switchLevel" text="Level Menu" />
+      <Button layoutX="485.0" layoutY="202.0" mnemonicParsing="false" onAction="#mainScreen" text="Main Menu" />
+   </children>
+</AnchorPane>
