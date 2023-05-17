@@ -6,7 +6,7 @@
 <?import javafx.scene.text.Text?>
 
 <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="456.0" prefWidth="641.0"
-            xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Controller">
+            xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Game">
    <children>
       <Button layoutX="58.0" layoutY="72.0" mnemonicParsing="false" onAction="#switchLvl1" prefHeight="70.0" prefWidth="112.0" text="1" />
       <Button layoutX="264.0" layoutY="72.0" mnemonicParsing="false" prefHeight="70.0" prefWidth="112.0" text="2" />
