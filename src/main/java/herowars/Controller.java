@@ -10,11 +10,15 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
+import javafx.scene.media.Media;
+import javafx.scene.media.MediaPlayer;
 
+import java.io.File;
 import java.io.IOException;
+import java.nio.file.Paths;
 
 
-public class Controller extends start_application{
+public class Controller extends start_application {
 
     private Stage stage;
     private Scene scene;
@@ -22,39 +26,55 @@ public class Controller extends start_application{
 
     private static Logger log = LogManager.getLogger(Controller.class);
 
+
+
+
     public void mainScreen(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/mainScreen.fxml"));
-        stage = (Stage)((Node)event.getSource()).getScene().getWindow();
+        stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
+music();
+
+    }
+
+    MediaPlayer mediaPlayer;
+    public void music() {
+        String s = "sound.mp3";
+        Media h = new Media(Paths.get(s).toUri().toString());
+        mediaPlayer = new MediaPlayer(h);
+        mediaPlayer.play();
+
     }
 
     public void settings(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/settingsScreen.fxml"));
-        stage = (Stage)((Node)event.getSource()).getScene().getWindow();
+        stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
         log.info("settings aufgerufen");
     }
-    public void closeApp(ActionEvent event) throws IOException{
-        stage = (Stage)((Node)event.getSource()).getScene().getWindow();
+
+    public void closeApp(ActionEvent event) throws IOException {
+        stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         stage.close();
         log.info("Programm wurde geschlossen");
     }
 
     public void switchLevel(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/level.fxml"));
-        stage = (Stage)((Node)event.getSource()).getScene().getWindow();
+        stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
         log.info("Levelauswahl wurde aufgerufen");
     }
+
     public void switchLvl1(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/level1.fxml"));
-        stage = (Stage)((Node)event.getSource()).getScene().getWindow();
+        stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
@@ -82,7 +102,7 @@ public class Controller extends start_application{
 
 
     }
-    public void startMusic(ActionEvent event) throws IOException{
-        stage = (Stage)((Node)event.getSource()).getScene().getWindow();
-    }
+
+
+
 }
