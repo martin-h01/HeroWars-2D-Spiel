@@ -1,18 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.shape.Ellipse?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="456.0" prefWidth="641.0" stylesheets="@foo.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Game">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="456.0" prefWidth="641.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Lvl1Controller">
    <children>
-      <Button layoutX="73.0" layoutY="341.0" mnemonicParsing="false" text="Player" />
-      <Button layoutX="198.0" layoutY="68.0" mnemonicParsing="false" text="Oppnent1" />
-      <Button layoutX="198.0" layoutY="144.0" mnemonicParsing="false" text="Oppnent2" />
-      <Button layoutX="198.0" layoutY="228.0" mnemonicParsing="false" text="Oppnent3" />
-      <Button layoutX="198.0" layoutY="305.0" mnemonicParsing="false" text="Oppnent4" />
-      <Button layoutX="21.0" layoutY="14.0" mnemonicParsing="false" onAction="#pause" text="Pause" />
-      <Ellipse fill="DODGERBLUE" layoutX="97.0" layoutY="274.0" radiusX="38.0" radiusY="57.0" stroke="BLACK" strokeType="INSIDE" />
-      <Ellipse fill="DODGERBLUE" layoutX="320.0" layoutY="81.0" radiusX="38.0" radiusY="60.0" stroke="BLACK" strokeType="INSIDE" />
+      <Ellipse fx:id="player" fill="DODGERBLUE" layoutX="97.0" layoutY="274.0" radiusX="38.0" radiusY="57.0" stroke="BLACK" strokeType="INSIDE" />
+      <Ellipse fx:id="opp" fill="DODGERBLUE" layoutX="320.0" layoutY="81.0" radiusX="38.0" radiusY="60.0" stroke="BLACK" strokeType="INSIDE" />
+      <Label layoutX="31.0" layoutY="21.0" text="Press ESC to pause game" />
    </children>
 </AnchorPane>

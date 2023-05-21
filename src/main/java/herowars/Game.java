@@ -40,7 +40,7 @@ public class Game extends start_application{
 
     MediaPlayer mediaPlayer;
     public void music() {
-        String s = "sound.mp3";
+        String s = "sound.wav";
         Media h = new Media(Paths.get(s).toUri().toString());
         mediaPlayer = new MediaPlayer(h);
         mediaPlayer.play();
