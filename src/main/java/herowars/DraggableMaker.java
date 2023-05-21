@@ -16,5 +16,15 @@ public class DraggableMaker {
             node.setLayoutX(mouseEvent.getSceneX() - mouseAnchorX);
             node.setLayoutY(mouseEvent.getSceneY() - mouseAnchorY);
         });
+
+    node.setOnMouseReleased(event -> {
+        node.setLayoutX(97.0);
+        node.setLayoutY(320.0);
+
+    });
+
+
+
+
     }
 }

@@ -25,9 +25,6 @@ public class Game extends start_application{
 
     private static Logger log = LogManager.getLogger(Game.class);
 
-
-
-
     public void mainScreen(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/mainScreen.fxml"));
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
@@ -40,7 +37,7 @@ public class Game extends start_application{
 
     MediaPlayer mediaPlayer;
     public void music() {
-        String s = "sound.wav";
+        String s = "/music/sound.wav";
         Media h = new Media(Paths.get(s).toUri().toString());
         mediaPlayer = new MediaPlayer(h);
         mediaPlayer.play();
