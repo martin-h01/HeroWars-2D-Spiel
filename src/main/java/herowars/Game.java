@@ -25,27 +25,29 @@ public class Game extends start_application{
 
     private static Logger log = LogManager.getLogger(Game.class);
 
-    public void mainScreen(ActionEvent event) throws IOException {
+    public void mainScreen( ActionEvent event) throws IOException {
+
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/mainScreen.fxml"));
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
-        music();
+
 
     }
 
-    MediaPlayer mediaPlayer;
-    public void music() {
+
+   /* public void music() {
         String s = "/music/sound.wav";
         Media h = new Media(Paths.get(s).toUri().toString());
         mediaPlayer = new MediaPlayer(h);
         mediaPlayer.play();
 
-    }
+    } */
 
     //Button settings
     public void settings(ActionEvent event) throws IOException {
+
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/settingsScreen.fxml"));
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         scene = new Scene(root);

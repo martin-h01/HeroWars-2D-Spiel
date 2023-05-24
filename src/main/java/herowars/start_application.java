@@ -8,17 +8,26 @@ import javafx.scene.Scene;
 import javafx.scene.control.TextArea;
 import javafx.scene.input.KeyEvent;
 import javafx.stage.Stage;
+
+import java.io.File;
 import java.io.IOException;
-/*import javafx.scene.media;
 import javafx.scene.media.Media;
 import javafx.scene.media.MediaPlayer;
-import javafx.stage.Stage;*/
+
 
 public class start_application extends Application {
 
     @Override
     public void start(Stage stage) throws IOException {
+
+
         try {
+
+            SoundThread soundThread = new SoundThread();
+            soundThread.init("src/main/resources/music/test.wav");
+            Thread thread= new Thread(soundThread);
+            thread.start();
+
             Parent root = FXMLLoader.load(getClass().getResource("/fxml/mainScreen.fxml"));
             Scene scene = new Scene(root);
             stage.setScene(scene);
@@ -33,6 +42,8 @@ public class start_application extends Application {
             e.printStackTrace();
         }
         TextArea loggingArea = new TextArea("");
+
+
     }
 
     public static void main(String[] args) {
