@@ -1,13 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
-<?import javafx.scene.shape.Ellipse?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
 
 <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="456.0" prefWidth="641.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Lvl1Controller">
    <children>
-      <Ellipse fx:id="player" fill="DODGERBLUE" layoutX="97.0" layoutY="274.0" radiusX="38.0" radiusY="57.0" stroke="BLACK" strokeType="INSIDE" />
-      <Ellipse fx:id="opp" fill="DODGERBLUE" layoutX="320.0" layoutY="81.0" radiusX="38.0" radiusY="60.0" stroke="BLACK" strokeType="INSIDE" />
       <Label layoutX="31.0" layoutY="21.0" text="Press ESC to pause game" />
+      <VBox layoutX="285.0" layoutY="94.0" prefHeight="346.0" prefWidth="96.0">
+         <children>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="90.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+         </children>
+      </VBox>
+      <VBox layoutX="164.0" layoutY="268.0" prefHeight="169.0" prefWidth="96.0">
+         <children>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+         </children>
+      </VBox>
+      <VBox layoutX="405.0" layoutY="180.0" prefHeight="258.0" prefWidth="96.0">
+         <children>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="90.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+         </children>
+      </VBox>
+      <VBox layoutX="523.0" layoutY="10.0" prefHeight="430.0" prefWidth="96.0">
+         <children>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="82.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="90.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+         </children>
+      </VBox>
+      <ImageView fx:id="player_character" fitHeight="86.0" fitWidth="96.0" layoutX="14.0" layoutY="343.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/player_character.gif" />
+         </image>
+      </ImageView>
    </children>
 </AnchorPane>

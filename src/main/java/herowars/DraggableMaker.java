@@ -17,12 +17,13 @@ public class DraggableMaker {
             node.setLayoutY(mouseEvent.getSceneY() - mouseAnchorY);
         });
 
-    node.setOnMouseReleased(event -> {
+
+
+        /* Reset character to former position
+        node.setOnMouseReleased(event -> {
         node.setLayoutX(97.0);
-        node.setLayoutY(320.0);
-
-    });
-
+        node.setLayoutY(320.0);});
+       */
 
 
 
