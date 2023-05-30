@@ -24,7 +24,7 @@ public class start_application extends Application {
         try {
 
             SoundThread soundThread = new SoundThread();
-            soundThread.init("src/main/resources/music/test.wav");
+            soundThread.init("src/main/resources/music/musik.wav");
             Thread thread= new Thread(soundThread);
             thread.start();
 

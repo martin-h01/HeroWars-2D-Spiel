@@ -7,6 +7,7 @@ import javafx.fxml.Initializable;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
+import javafx.scene.image.ImageView;
 import javafx.scene.shape.Ellipse;
 import javafx.stage.Stage;
 
@@ -18,16 +19,15 @@ public class Lvl1Controller implements Initializable {
     private Stage stage;
     private Scene scene;
     private Parent root;
+
     @FXML
-    protected Ellipse player;
-    @FXML
-    protected Ellipse opp;
+    protected ImageView player_character; //Stickman Character
 
     DraggableMaker draggableMaker = new DraggableMaker();
 
     @Override
     public void initialize(URL url, ResourceBundle resourceBundle) {
-        draggableMaker.makeDraggable(opp);
-        draggableMaker.makeDraggable(player);
+
+        draggableMaker.makeDraggable(player_character);
     }
 }
