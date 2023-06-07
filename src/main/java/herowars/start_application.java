@@ -31,6 +31,8 @@ public class start_application extends Application {
             Parent root = FXMLLoader.load(getClass().getResource("/fxml/mainScreen.fxml"));
             Scene scene = new Scene(root);
             stage.setScene(scene);
+            stage.setResizable(false);
+            stage.setTitle("HeroWars");
             stage.show();
             scene.setOnKeyPressed(new EventHandler<KeyEvent>() {
                 @Override
