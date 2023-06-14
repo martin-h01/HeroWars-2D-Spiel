@@ -20,7 +20,7 @@
       </VBox>
       <VBox layoutX="164.0" layoutY="268.0" prefHeight="169.0" prefWidth="96.0">
          <children>
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+            <Rectangle fx:id="o1" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
             <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
          </children>
       </VBox>

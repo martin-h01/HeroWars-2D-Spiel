@@ -9,6 +9,7 @@ import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.image.ImageView;
 import javafx.scene.shape.Ellipse;
+import javafx.scene.shape.Rectangle;
 import javafx.stage.Stage;
 
 import java.io.IOException;
@@ -22,9 +23,9 @@ public class Lvl1Controller implements Initializable {
 
     @FXML
     protected ImageView player_character; //Stickman Character
-
     DraggableMaker draggableMaker = new DraggableMaker();
 
+    protected Rectangle o1;
     @Override
     public void initialize(URL url, ResourceBundle resourceBundle) {
 

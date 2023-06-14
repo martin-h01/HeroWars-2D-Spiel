@@ -25,29 +25,23 @@ public class Game extends start_application{
 
     private static Logger log = LogManager.getLogger(Game.class);
 
-    public void mainScreen( ActionEvent event) throws IOException {
-
+    public void mainScreen(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/mainScreen.fxml"));
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
-
-
+        music();
     }
-
-
-   /* public void music() {
+    MediaPlayer mediaPlayer;
+    public void music() {
         String s = "/music/sound.wav";
         Media h = new Media(Paths.get(s).toUri().toString());
         mediaPlayer = new MediaPlayer(h);
         mediaPlayer.play();
-
-    } */
-
+    }
     //Button settings
     public void settings(ActionEvent event) throws IOException {
-
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/settingsScreen.fxml"));
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         scene = new Scene(root);
@@ -55,14 +49,12 @@ public class Game extends start_application{
         stage.show();
         log.info("settings aufgerufen");
     }
-
     //Button close game
     public void closeApp(ActionEvent event) throws IOException {
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         stage.close();
         log.info("Programm wurde geschlossen");
     }
-
     //Start Game button
     public void switchLevel(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/level.fxml"));
@@ -72,7 +64,6 @@ public class Game extends start_application{
         stage.show();
         log.info("Levelauswahl wurde aufgerufen");
     }
-
     public void switchLvl1(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/level1.fxml"));
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
@@ -81,10 +72,7 @@ public class Game extends start_application{
         stage.show();
 
         scene.setOnKeyPressed(this::handleKeyPress);
-
-
     }
-
     private void handleKeyPress(KeyEvent event) {
         if (event.getCode() == KeyCode.ESCAPE) {
             try {
@@ -95,15 +83,9 @@ public class Game extends start_application{
             }
         }
     }
-
     public void pause() throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/pause.fxml"));
         scene = new Scene(root);
         stage.setScene(scene);
-
-
     }
-
-
-
 }

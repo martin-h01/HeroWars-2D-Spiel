@@ -14,7 +14,6 @@ public class SoundThread implements  Runnable{
 
     public void init(String filePath) {
         try {
-
             File musicSource = new File(filePath);
             if (musicSource.exists()) {
                 AudioInputStream audioInputStream = AudioSystem.getAudioInputStream(musicSource);
