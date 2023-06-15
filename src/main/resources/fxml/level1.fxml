@@ -10,14 +10,6 @@
 <AnchorPane maxHeight="456.0" maxWidth="641.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="456.0" prefWidth="641.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Lvl1Controller">
    <children>
       <Label layoutX="31.0" layoutY="21.0" text="Press ESC to pause game" />
-      <VBox layoutX="285.0" layoutY="94.0" prefHeight="346.0" prefWidth="96.0">
-         <children>
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="90.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-         </children>
-      </VBox>
       <VBox layoutX="164.0" layoutY="268.0" prefHeight="169.0" prefWidth="96.0">
          <children>
             <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
@@ -40,7 +32,16 @@
             <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
          </children>
       </VBox>
-      <ImageView fx:id="player_character" fitHeight="86.0" fitWidth="96.0" layoutX="14.0" layoutY="343.0" pickOnBounds="true" preserveRatio="true">
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="90.0" layoutX="282.0" layoutY="349.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" layoutX="282.0" layoutY="176.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="282.0" layoutY="90.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <ImageView fx:id="character_opponent" fitHeight="65.0" fitWidth="80.0" layoutX="290.0" layoutY="101.0" smooth="false">
+         <image>
+            <Image url="@../images/character_opponent.png" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" layoutX="282.0" layoutY="263.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <ImageView fx:id="player_character" fitHeight="86.0" fitWidth="96.0" layoutX="14.0" layoutY="364.0" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../images/player_character.gif" />
          </image>

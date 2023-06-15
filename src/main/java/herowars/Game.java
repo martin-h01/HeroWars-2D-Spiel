@@ -37,14 +37,6 @@ public class Game extends start_application{
     }
 
 
-   /* public void music() {
-        String s = "/music/sound.wav";
-        Media h = new Media(Paths.get(s).toUri().toString());
-        mediaPlayer = new MediaPlayer(h);
-        mediaPlayer.play();
-
-    } */
-
     //Button settings
     public void settings(ActionEvent event) throws IOException {
 
@@ -81,6 +73,7 @@ public class Game extends start_application{
         stage.show();
 
         scene.setOnKeyPressed(this::handleKeyPress);
+
 
 
     }
