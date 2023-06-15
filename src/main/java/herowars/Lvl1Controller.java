@@ -1,5 +1,5 @@
 package herowars;
-import javafx.animation.PauseTransition;
+
 import javafx.animation.TranslateTransition;
 import javafx.fxml.FXML;
 import javafx.fxml.Initializable;
