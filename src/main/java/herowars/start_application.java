@@ -19,10 +19,7 @@ public class start_application extends Application {
 
     @Override
     public void start(Stage stage) throws IOException {
-
-
         try {
-
             SoundThread soundThread = new SoundThread();
             soundThread.init("src/main/resources/music/musik.wav");
             Thread thread= new Thread(soundThread);
