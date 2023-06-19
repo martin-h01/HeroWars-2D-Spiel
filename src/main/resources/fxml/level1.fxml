@@ -4,46 +4,98 @@
 <?import javafx.scene.image.Image?>
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
-<?import javafx.scene.layout.VBox?>
 <?import javafx.scene.shape.Rectangle?>
 
 <AnchorPane maxHeight="456.0" maxWidth="641.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="456.0" prefWidth="641.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Lvl1Controller">
    <children>
       <Label layoutX="31.0" layoutY="21.0" text="Press ESC to pause game" />
-      <VBox layoutX="164.0" layoutY="268.0" prefHeight="169.0" prefWidth="96.0">
-         <children>
-            <Rectangle fx:id="o1" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-         </children>
-      </VBox>
-      <VBox layoutX="405.0" layoutY="180.0" prefHeight="258.0" prefWidth="96.0">
-         <children>
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="90.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-         </children>
-      </VBox>
-      <VBox layoutX="523.0" layoutY="10.0" prefHeight="430.0" prefWidth="96.0">
-         <children>
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="82.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="90.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-         </children>
-      </VBox>
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="90.0" layoutX="282.0" layoutY="349.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="87.0" layoutX="282.0" layoutY="176.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="282.0" layoutY="90.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
-      <ImageView fx:id="character_opponent" fitHeight="65.0" fitWidth="80.0" layoutX="290.0" layoutY="101.0" smooth="false">
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="85.0" layoutX="282.0" layoutY="362.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="85.0" layoutX="282.0" layoutY="192.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="85.0" layoutX="282.0" layoutY="107.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <ImageView fx:id="character_opponent" fitHeight="65.0" fitWidth="80.0" layoutX="290.0" layoutY="117.0" smooth="false">
          <image>
             <Image url="@../images/character_opponent.png" />
          </image>
       </ImageView>
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="86.0" layoutX="282.0" layoutY="263.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="85.0" layoutX="282.0" layoutY="277.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
       <ImageView fx:id="player_character" fitHeight="86.0" fitWidth="96.0" layoutX="14.0" layoutY="364.0" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../images/player_character.gif" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="85.0" layoutX="396.0" layoutY="362.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="85.0" layoutX="169.0" layoutY="361.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="85.0" layoutX="396.0" layoutY="192.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="85.0" layoutX="396.0" layoutY="277.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="90.0" layoutX="509.0" layoutY="17.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="85.0" layoutX="509.0" layoutY="362.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="85.0" layoutX="509.0" layoutY="107.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="85.0" layoutX="509.0" layoutY="192.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfdfd" height="85.0" layoutX="509.0" layoutY="277.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="85.0" layoutX="169.0" layoutY="276.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+      <ImageView fx:id="character_opponent5" fitHeight="65.0" fitWidth="80.0" layoutX="517.0" layoutY="30.0">
+         <image>
+            <Image url="@../images/character_opponent.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="character_opponent3" fitHeight="65.0" fitWidth="80.0" layoutX="177.0" layoutY="372.0">
+         <image>
+            <Image url="@../images/character_opponent.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="opponent1" fitHeight="62.0" fitWidth="60.0" layoutX="187.0" layoutY="288.0">
+         <image>
+            <Image url="@../images/opponent.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="opponent4" fitHeight="62.0" fitWidth="60.0" layoutX="414.0" layoutY="374.0">
+         <image>
+            <Image url="@../images/opponent.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="character_opponent4" fitHeight="65.0" fitWidth="80.0" layoutX="404.0" layoutY="286.0">
+         <image>
+            <Image url="@../images/character_opponent.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="opponent3" fitHeight="62.0" fitWidth="60.0" layoutX="414.0" layoutY="204.0">
+         <image>
+            <Image url="@../images/opponent.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="character_opponent2" fitHeight="65.0" fitWidth="80.0" layoutX="290.0" layoutY="286.0" smooth="false">
+         <image>
+            <Image url="@../images/character_opponent.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="character_opponent6" fitHeight="65.0" fitWidth="80.0" layoutX="517.0" layoutY="203.0" smooth="false">
+         <image>
+            <Image url="@../images/character_opponent.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="opponent6" fitHeight="62.0" fitWidth="60.0" layoutX="527.0" layoutY="289.0">
+         <image>
+            <Image url="@../images/opponent.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="opponent2" fitHeight="62.0" fitWidth="60.0" layoutX="300.0" layoutY="374.0">
+         <image>
+            <Image url="@../images/opponent.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="character_opponent1" fitHeight="65.0" fitWidth="80.0" layoutX="290.0" layoutY="203.0">
+         <image>
+            <Image url="@../images/character_opponent.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="opponent5" fitHeight="62.0" fitWidth="60.0" layoutX="527.0" layoutY="119.0">
+         <image>
+            <Image url="@../images/opponent.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="character_opponent7" fitHeight="65.0" fitWidth="80.0" layoutX="517.0" layoutY="372.0" smooth="false">
+         <image>
+            <Image url="@../images/character_opponent.png" />
          </image>
       </ImageView>
    </children>
