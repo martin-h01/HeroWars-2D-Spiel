@@ -20,19 +20,17 @@ public class DraggableMaker{
         });
 
         node.setOnMouseDragged(mouseEvent -> {
+
             node.setLayoutX(mouseEvent.getSceneX() - mouseAnchorX);
             node.setLayoutY(mouseEvent.getSceneY() - mouseAnchorY);
+
         });
 
 
-/*
-        // Reset character to former position
-        node.setOnMouseReleased(event -> {
-        node.setLayoutX(97.0);
-        node.setLayoutY(320.0);});
-
-*/
-
 
     }
+
+
+
+
 }
