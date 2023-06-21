@@ -1,17 +1,23 @@
 package herowars;
 
-public class Settings {
+import javafx.event.ActionEvent;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
+import javafx.scene.Parent;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
 
-    private int music_volume=100;
+import java.io.IOException;
 
-    public void music_on(int volume){
+public class Settings extends start_application {
 
-        music_volume=100;
-    }
-    public void music_off(int music){
+    //Button settings
 
-        music_volume=0;
-    }
+    private Stage stage;
+    private Scene scene;
+    private Parent root;
+
+
 
 
 

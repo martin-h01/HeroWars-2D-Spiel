@@ -95,7 +95,7 @@
       </ImageView>
       <ImageView fx:id="player_character" fitHeight="86.0" fitWidth="96.0" layoutX="14.0" layoutY="364.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../images/player_character.gif" />
+            <Image url="@../images/main_character.png" />
          </image>
       </ImageView>
    </children>

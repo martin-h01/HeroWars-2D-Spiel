@@ -1,6 +1,6 @@
 package herowars;
 
-import javafx.animation.Animation;
+import javafx.animation.AnimationTimer;
 import javafx.animation.KeyFrame;
 import javafx.animation.KeyValue;
 import javafx.animation.Timeline;
@@ -11,14 +11,17 @@ import javafx.scene.image.ImageView;
 import javafx.util.Duration;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-
 import java.net.URL;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Objects;
 import java.util.ResourceBundle;
 
 public class Lvl1Controller implements Initializable {
+
+    private static Logger log = LogManager.getLogger(Lvl1Controller.class);
+    DraggableMaker draggableMaker = new DraggableMaker();
+    private List<ImageView> character_opponents;
+    private boolean isHovering = false;
 
     @FXML
     private ImageView player_character; //Draggable Character
@@ -50,24 +53,24 @@ public class Lvl1Controller implements Initializable {
     private ImageView opponent5;
     @FXML
     private ImageView opponent6;
-//.../
-    private List<ImageView> character_opponents;
-    private boolean isHovering = false;
 
-    DraggableMaker draggableMaker = new DraggableMaker();
-
-
-    private static Logger log = LogManager.getLogger(Lvl1Controller.class);
-
-
+    int currentFrame = 0;
+    AnimationTimer FrameRate = new AnimationTimer() {
+        @Override
+        public void handle(long l) {
+            currentFrame++;
+            if (currentFrame == 70){
+                player_character.setImage(new Image(getClass().getResource("/images/main_character.png").toString()));
+                currentFrame = 0;
+                this.stop();
+            }
+        }
+    };
 
     @Override
     public void initialize(URL url, ResourceBundle resourceBundle) {
 
-
-
         draggableMaker.makeDraggable(player_character);
-
 
         character_opponents = new ArrayList<>();
         character_opponents.add(character_opponent0);
@@ -94,12 +97,16 @@ public class Lvl1Controller implements Initializable {
                     // Überprüfen, ob player_character sich in einem Radius von 45px von einem opponent befindet
                     if (isPlayerCharacterNearOpponent(opponent, 45)) {
                         opponent.setVisible(false);
+                        player_character.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
+                        log.debug("Opponent gelöscht");
                     }
                 }
-            }
-            // Position des player_character zurücksetzen mit Verzögerung
-            resetPlayerCharacterPosition();
 
+            }
+
+            // Position des player_character zurücksetzen mit Verzögerung
+           FrameRate.start();
+            resetPlayerCharacterPosition();
         });
 
         player_character.setOnMouseEntered(event -> {
@@ -124,21 +131,27 @@ public class Lvl1Controller implements Initializable {
 
         return distanceX <= radius && distanceY <= radius;
 
-
     }
 
     private void resetPlayerCharacterPosition() {
         double targetX = 13;
         double targetY = 364;
 
+        Duration delay = Duration.seconds(1.0); // Delay of 0.2 seconds
         Duration duration = Duration.seconds(0.5);
+
         KeyValue keyValueX = new KeyValue(player_character.layoutXProperty(), targetX);
         KeyValue keyValueY = new KeyValue(player_character.layoutYProperty(), targetY);
         KeyFrame keyFrame = new KeyFrame(duration, keyValueX, keyValueY);
 
         Timeline timeline = new Timeline(keyFrame);
+        timeline.setDelay(delay); // Set the delay before starting the animation
         timeline.play();
     }
+
+
+
+
 
 
 }

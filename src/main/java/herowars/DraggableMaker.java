@@ -1,15 +1,11 @@
 package herowars;
 
-import javafx.animation.Animation;
-import javafx.animation.KeyFrame;
-import javafx.animation.Timeline;
+import javafx.animation.AnimationTimer;
 import javafx.scene.Node;
-import javafx.util.Duration;
 
 public class DraggableMaker{
     private static double mouseAnchorX;
     private static double mouseAnchorY;
-
 
     public void makeDraggable(Node node){
 
@@ -25,12 +21,5 @@ public class DraggableMaker{
             node.setLayoutY(mouseEvent.getSceneY() - mouseAnchorY);
 
         });
-
-
-
     }
-
-
-
-
 }

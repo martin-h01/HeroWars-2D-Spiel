@@ -31,18 +31,10 @@ public class start_application extends Application {
             stage.setResizable(false);
             stage.setTitle("HeroWars");
             stage.show();
-            scene.setOnKeyPressed(new EventHandler<KeyEvent>() {
-                @Override
-                public void handle(KeyEvent keyEvent) {
-                    System.out.println("HI");
-                }
-            });
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
-        TextArea loggingArea = new TextArea("");
 
-
+            } catch (Exception e) {
+                e.printStackTrace();
+            }
     }
 
     public static void main(String[] args) {
