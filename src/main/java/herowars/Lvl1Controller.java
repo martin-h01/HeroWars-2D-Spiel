@@ -50,6 +50,7 @@ public class Lvl1Controller implements Initializable {
     private ImageView opponent5;
     @FXML
     private ImageView opponent6;
+//../
 //.../
     private List<ImageView> character_opponents;
     private boolean isHovering = false;
