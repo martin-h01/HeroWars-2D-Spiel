@@ -14,6 +14,8 @@ import javafx.scene.image.ImageView;
 import javafx.scene.shape.Circle;
 import javafx.stage.Stage;
 import javafx.util.Duration;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
 import java.io.IOException;
 import java.net.URL;
@@ -31,7 +33,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
     protected Label playerHealthLabel, opp1Label, opp2Label, opp3Label, opp4Label, opp5Label, opp6Label, opp7Label, opp8Label,
             opp9Label, opp10Label, opp11Label, opp12Label, opp13Label, opp14Label;
     DraggableMaker draggableMaker = new DraggableMaker();
-
+    private static Logger log = LogManager.getLogger(Level1.class);
     public void initialize() {
         draggableMaker.makeDraggable(player);
     }
@@ -57,6 +59,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
 
 
         player.setOnMouseReleased(event -> {
+            log.debug("Mouse Released");
             if (player.getBoundsInParent().intersects(opponent1.getBoundsInParent())) {
 
                 int playerHP = Integer.parseInt(playerHealthLabel.getText()); //Player health Label Wert in ein Int
@@ -68,6 +71,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp1Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp1Label.setVisible(false); //Macht es unsichtbar
                     opponent1.setVisible(false); //Macht es unsichtbar
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -95,6 +99,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp2Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp2Label.setVisible(false); //Macht es unsichtbar
                     opponent2.setVisible(false); //Macht es unsichtbar
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -122,7 +127,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp3Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp3Label.setVisible(false); //Macht es unsichtbar
                     opponent3.setVisible(false); //Macht es unsichtbar
-
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -150,7 +155,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp4Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp4Label.setVisible(false); //Macht es unsichtbar
                     opponent4.setVisible(false); //Macht es unsichtbar
-
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -178,7 +183,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp5Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp5Label.setVisible(false); //Macht es unsichtbar
                     opponent5.setVisible(false); //Macht es unsichtbar
-
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -206,7 +211,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp6Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp6Label.setVisible(false); //Macht es unsichtbar
                     opponent6.setVisible(false); //Macht es unsichtbar
-
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -234,7 +239,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp7Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp7Label.setVisible(false); //Macht es unsichtbar
                     opponent7.setVisible(false); //Macht es unsichtbar
-
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -262,7 +267,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp8Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp8Label.setVisible(false); //Macht es unsichtbar
                     opponent8.setVisible(false); //Macht es unsichtbar
-
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -290,7 +295,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp9Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp9Label.setVisible(false); //Macht es unsichtbar
                     opponent9.setVisible(false); //Macht es unsichtbar
-
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -318,7 +323,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp10Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp10Label.setVisible(false); //Macht es unsichtbar
                     opponent10.setVisible(false); //Macht es unsichtbar
-
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -346,7 +351,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp11Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp11Label.setVisible(false); //Macht es unsichtbar
                     opponent11.setVisible(false); //Macht es unsichtbar
-
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -374,7 +379,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp12Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp12Label.setVisible(false); //Macht es unsichtbar
                     opponent12.setVisible(false); //Macht es unsichtbar
-
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -402,7 +407,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp13Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp13Label.setVisible(false); //Macht es unsichtbar
                     opponent13.setVisible(false); //Macht es unsichtbar
-
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
@@ -430,7 +435,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     opp14Label.setText("0"); //Setzt das Opponent Label auf 0
                     opp14Label.setVisible(false); //Macht es unsichtbar
                     opponent14.setVisible(false); //Macht es unsichtbar
-
+                    log.debug("Opponent gelöscht");
                     player.setImage(new Image(getClass().getResource("/images/player_character.gif").toString()));
                     PauseTransition wait = new PauseTransition(Duration.seconds(1));
                     wait.setOnFinished((e) -> player.setImage(new Image(getClass().getResource("/images/main_character.png").toString())));
