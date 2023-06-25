@@ -33,12 +33,7 @@ public class Game extends start_application{
         stage.setScene(scene);
         stage.show();
 
-
     }
-
-
-
-
     //Button close game
     public void closeApp(ActionEvent event) throws IOException {
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();

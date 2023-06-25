@@ -1,3 +1,5 @@
+/*
+
 package herowars;
 
 import javafx.animation.AnimationTimer;
@@ -88,8 +90,6 @@ public class Lvl1Controller implements Initializable {
         character_opponents.add(opponent5);
         character_opponents.add(opponent6);
 
-        /***********************************************************************************************************************************************************/
-
         player_character.setOnMouseReleased(event -> {
             log.debug("Mouse Released");
             if (isHovering) {
@@ -101,11 +101,10 @@ public class Lvl1Controller implements Initializable {
                         log.debug("Opponent gelöscht");
                     }
                 }
-
             }
 
             // Position des player_character zurücksetzen mit Verzögerung
-           FrameRate.start();
+            FrameRate.start();
             resetPlayerCharacterPosition();
         });
 
@@ -148,10 +147,7 @@ public class Lvl1Controller implements Initializable {
         timeline.setDelay(delay); // Set the delay before starting the animation
         timeline.play();
     }
-
-
-
-
-
-
 }
+
+
+*/
