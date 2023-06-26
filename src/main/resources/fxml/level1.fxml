@@ -112,6 +112,6 @@
       <Label fx:id="opp10Label" layoutX="515.0" layoutY="365.0" text="Label" />
       <Label fx:id="opp11Label" layoutX="516.0" layoutY="275.0" text="Label" />
       <Label fx:id="opp12Label" layoutX="516.0" layoutY="190.0" text="Label" />
-      <Label fx:id="playerHealthLabel" layoutX="48.0" layoutY="342.0" text="Label" />
+      <Label fx:id="playerHealthLabel" layoutX="48.0" layoutY="342.0"  text="Label" />
    </children>
 </AnchorPane>
