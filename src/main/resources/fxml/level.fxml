@@ -5,22 +5,25 @@
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-<AnchorPane maxHeight="456.0" maxWidth="641.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="456.0" prefWidth="641.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Game">
+<AnchorPane maxHeight="456.0" maxWidth="641.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="456.0" prefWidth="641.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Game">
    <children>
-      <Button layoutX="58.0" layoutY="72.0" mnemonicParsing="false" onAction="#switchLvl1" prefHeight="70.0" prefWidth="112.0" text="1" />
-      <Button layoutX="264.0" layoutY="72.0" mnemonicParsing="false" prefHeight="70.0" prefWidth="112.0" text="2" />
-      <Button layoutX="456.0" layoutY="72.0" mnemonicParsing="false" prefHeight="70.0" prefWidth="112.0" text="3" />
-      <Button layoutX="58.0" layoutY="193.0" mnemonicParsing="false" prefHeight="70.0" prefWidth="112.0" text="4" />
-      <Button layoutX="264.0" layoutY="193.0" mnemonicParsing="false" prefHeight="70.0" prefWidth="112.0" text="5" />
-      <Button layoutX="456.0" layoutY="193.0" mnemonicParsing="false" prefHeight="70.0" prefWidth="112.0" text="6" />
-      <Button layoutX="58.0" layoutY="322.0" mnemonicParsing="false" prefHeight="70.0" prefWidth="112.0" text="7" />
-      <Button layoutX="264.0" layoutY="322.0" mnemonicParsing="false" prefHeight="70.0" prefWidth="112.0" text="8" />
-      <Button layoutX="456.0" layoutY="322.0" mnemonicParsing="false" prefHeight="70.0" prefWidth="112.0" text="9" />
-      <Text layoutX="265.0" layoutY="50.0" strokeType="OUTSIDE" strokeWidth="0.0" text="LEVELS">
+      <Button layoutX="63.0" layoutY="207.0" mnemonicParsing="false" onAction="#switchLvl1" prefHeight="70.0" prefWidth="112.0" text="1">
          <font>
-            <Font name="System Bold" size="33.0" />
+            <Font size="20.0" />
+         </font></Button>
+      <Button layoutX="268.0" layoutY="207.0" mnemonicParsing="false" prefHeight="70.0" prefWidth="112.0" text="2">
+         <font>
+            <Font size="20.0" />
+         </font></Button>
+      <Button layoutX="470.0" layoutY="207.0" mnemonicParsing="false" prefHeight="70.0" prefWidth="112.0" text="3">
+         <font>
+            <Font size="20.0" />
+         </font></Button>
+      <Text layoutX="250.0" layoutY="82.0" strokeType="OUTSIDE" strokeWidth="0.0" text="LEVELS" wrappingWidth="331.578125">
+         <font>
+            <Font name="System Bold" size="40.0" />
          </font>
       </Text>
-      <Button layoutX="22.0" layoutY="14.0" mnemonicParsing="false" onAction="#mainScreen" text="Back" />
+      <Button layoutX="22.0" layoutY="34.0" mnemonicParsing="false" onAction="#mainScreen" text="Back" />
    </children>
 </AnchorPane>
