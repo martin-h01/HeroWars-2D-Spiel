@@ -1,17 +1,14 @@
 package herowars;
 
 import javafx.animation.*;
-import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.fxml.Initializable;
-import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Label;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
-import javafx.scene.shape.Circle;
 import javafx.stage.Stage;
 import javafx.util.Duration;
 import org.apache.logging.log4j.LogManager;
@@ -22,6 +19,7 @@ import java.net.URL;
 import java.util.ResourceBundle;
 
 public class Level1 extends PlayerAndOpponent implements Initializable {
+
     @FXML
     protected ImageView player, opponent1, opponent2, opponent3, opponent4, opponent5, opponent6, opponent7, opponent8,
             opponent9, opponent10, opponent11, opponent12, opponent13, opponent14;
@@ -33,7 +31,6 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
     public void initialize() {
         draggableMaker.makeDraggable(player);
     }
-
     @FXML
     public void initialize(URL url, ResourceBundle resourceBundle) {
         draggableMaker.makeDraggable(player);
@@ -74,7 +71,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp1Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -102,7 +99,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() && playerHP < opp2Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -130,7 +127,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp3Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -158,7 +155,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp4Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -186,7 +183,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp5Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -214,7 +211,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp6Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -242,7 +239,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp7Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -270,7 +267,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp8Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -298,7 +295,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp9Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -326,7 +323,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp10Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -354,7 +351,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp11Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -382,7 +379,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp12Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -410,7 +407,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp13Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();
@@ -438,7 +435,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                     wait.play();
                 } else if (playerHealthLabel.isVisible() || playerHP < opp14Health) {
                     try {
-                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeat.fxml"));
+                        FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/defeatLvl1.fxml"));
                         Parent root = loader.load();
                         Scene scene = new Scene(root);
                         Stage stage = (Stage) player.getScene().getWindow();

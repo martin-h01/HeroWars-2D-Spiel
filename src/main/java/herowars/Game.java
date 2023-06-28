@@ -32,7 +32,6 @@ public class Game extends start_application{
         scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
-
     }
     //Button close game
     public void closeApp(ActionEvent event) throws IOException {
@@ -40,7 +39,6 @@ public class Game extends start_application{
         stage.close();
         log.info("Programm wurde geschlossen");
     }
-
     //Start Game button
     public void switchLevel(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/level.fxml"));
@@ -50,7 +48,6 @@ public class Game extends start_application{
         stage.show();
         log.info("Levelauswahl wurde aufgerufen");
     }
-
     public void switchLvl1(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/level1.fxml"));
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
