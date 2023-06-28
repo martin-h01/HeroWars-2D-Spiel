@@ -30,12 +30,12 @@
                 <Image url="@../images/character_opponent.png" />
             </image>
         </ImageView>
-        <ImageView fx:id="opponent7" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="414.0" layoutY="379.0">
+        <ImageView fx:id="opponent6" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="414.0" layoutY="379.0">
             <image>
                 <Image url="@../images/opponent.png" />
             </image>
         </ImageView>
-        <ImageView fx:id="opponent8" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="406.0" layoutY="289.0">
+        <ImageView fx:id="opponent7" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="406.0" layoutY="289.0">
             <image>
                 <Image url="@../images/character_opponent.png" />
             </image>
@@ -45,12 +45,12 @@
                 <Image url="@../images/character_opponent.png" />
             </image>
         </ImageView>
-        <ImageView fx:id="opponent12" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="521.0" layoutY="202.0" smooth="false">
+        <ImageView fx:id="opponent11" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="521.0" layoutY="202.0" smooth="false">
             <image>
                 <Image url="@../images/character_opponent.png" />
             </image>
         </ImageView>
-        <ImageView fx:id="opponent11" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="528.0" layoutY="289.0">
+        <ImageView fx:id="opponent10" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="528.0" layoutY="289.0">
             <image>
                 <Image url="@../images/opponent.png" />
             </image>
@@ -65,12 +65,12 @@
                 <Image url="@../images/character_opponent.png" />
             </image>
         </ImageView>
-        <ImageView fx:id="opponent13" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="413.0" layoutY="204.0">
+        <ImageView fx:id="opponent8" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="413.0" layoutY="204.0">
             <image>
                 <Image url="@../images/opponent.png" />
             </image>
         </ImageView>
-        <ImageView fx:id="opponent10" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="520.0" layoutY="378.0" smooth="false">
+        <ImageView fx:id="opponent9" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="520.0" layoutY="378.0" smooth="false">
             <image>
                 <Image url="@../images/character_opponent.png" />
             </image>
@@ -85,12 +85,12 @@
         <Label fx:id="opp3Label" layoutX="291.0" layoutY="364.0" text="Label" />
         <Label fx:id="opp4Label" layoutX="293.0" layoutY="275.0" text="Label" />
         <Label fx:id="opp5Label" layoutX="287.0" layoutY="193.0" text="Label" />
-        <Label fx:id="opp13Label" layoutX="402.0" layoutY="188.0" text="Label" />
-        <Label fx:id="opp7Label" layoutX="406.0" layoutY="365.0" text="Label" />
-        <Label fx:id="opp8Label" layoutX="406.0" layoutY="274.0" text="Label" />
-        <Label fx:id="opp10Label" layoutX="515.0" layoutY="365.0" text="Label" />
-        <Label fx:id="opp11Label" layoutX="516.0" layoutY="275.0" text="Label" />
-        <Label fx:id="opp12Label" layoutX="516.0" layoutY="190.0" text="Label" />
+        <Label fx:id="opp8Label" layoutX="402.0" layoutY="188.0" text="Label" />
+        <Label fx:id="opp6Label" layoutX="406.0" layoutY="365.0" text="Label" />
+        <Label fx:id="opp7Label" layoutX="406.0" layoutY="274.0" text="Label" />
+        <Label fx:id="opp9Label" layoutX="515.0" layoutY="365.0" text="Label" />
+        <Label fx:id="opp10Label" layoutX="516.0" layoutY="275.0" text="Label" />
+        <Label fx:id="opp11Label" layoutX="516.0" layoutY="190.0" text="Label" />
         <Label fx:id="playerHealthLabel" layoutX="48.0" layoutY="342.0" text="Label" />
     </children>
 </AnchorPane>
