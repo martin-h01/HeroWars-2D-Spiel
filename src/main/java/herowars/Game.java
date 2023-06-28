@@ -10,12 +10,9 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
-import javafx.scene.media.Media;
-import javafx.scene.media.MediaPlayer;
-
-import java.io.File;
+import javax.imageio.IIOParam;
 import java.io.IOException;
-import java.nio.file.Paths;
+
 
 public class Game extends start_application{
 
@@ -24,6 +21,7 @@ public class Game extends start_application{
     private Parent root;
 
     private static Logger log = LogManager.getLogger(Game.class);
+    private IIOParam loader;
 
     public void mainScreen( ActionEvent event) throws IOException {
 
@@ -59,20 +57,16 @@ public class Game extends start_application{
         stage.show();
 
         scene.setOnKeyPressed(this::handleKeyPress);
-
-
-
     }
 
     public void settings(ActionEvent event) throws IOException {
-        Parent root = FXMLLoader.load(getClass().getResource("/fxml/settingsScreen.fxml"));
+        root = FXMLLoader.load(getClass().getResource("/fxml/settingsScreen.fxml"));
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
-        log.info("settings aufgerufen");
+        log.info("Settings aufgerufen");
     }
-
 
 
 
@@ -97,7 +91,8 @@ public class Game extends start_application{
 
     }
 
+    }
 
 
 
-}
+
