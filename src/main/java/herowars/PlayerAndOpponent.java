@@ -3,7 +3,6 @@ package herowars;
 import java.util.Random;
 
 public abstract class PlayerAndOpponent {
-
     Random r = new Random();
     protected int playerhealth = 20+r.nextInt(10); // zwischen 20 und 30 --> da 20+10 //kleinste ist 20
     protected int opphealth1 = r.nextInt(playerhealth);  //kleinste ist 1 --> also 21      größte ist 59

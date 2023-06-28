@@ -57,13 +57,16 @@ public class Game extends start_application{
         scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
-
         scene.setOnKeyPressed(this::handleKeyPress);
-
-
-
     }
-
+    public void switchLvl2(ActionEvent event) throws IOException {
+        Parent root = FXMLLoader.load(getClass().getResource("/fxml/level2.fxml"));
+        stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        scene = new Scene(root);
+        stage.setScene(scene);
+        stage.show();
+        scene.setOnKeyPressed(this::handleKeyPress);
+    }
     public void settings(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/settingsScreen.fxml"));
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
@@ -72,11 +75,6 @@ public class Game extends start_application{
         stage.show();
         log.info("settings aufgerufen");
     }
-
-
-
-
-
     private void handleKeyPress(KeyEvent event) {
         if (event.getCode() == KeyCode.ESCAPE) {
             try {
@@ -87,17 +85,10 @@ public class Game extends start_application{
             }
         }
     }
-
-
     public void pause() throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/pause.fxml"));
         scene = new Scene(root);
         stage.setScene(scene);
 
-
     }
-
-
-
-
 }

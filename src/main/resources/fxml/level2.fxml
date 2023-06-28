@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+
+<AnchorPane maxHeight="456.0" maxWidth="641.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="456.0" prefWidth="641.0" stylesheets="@../styles/menu.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Level2">
+    <children>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="398.0" layoutY="189.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="511.0" layoutY="188.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="511.0" layoutY="274.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="511.0" layoutY="360.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="398.0" layoutY="273.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="282.0" layoutY="360.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="398.0" layoutY="359.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="282.0" layoutY="188.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="282.0" layoutY="274.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="169.0" layoutY="273.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="86.0" layoutX="169.0" layoutY="359.0" stroke="BLACK" strokeType="INSIDE" width="96.0" />
+        <Label layoutX="31.0" layoutY="21.0" text="Press ESC to pause game" />
+        <ImageView fx:id="opponent2" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="177.0" layoutY="292.0" smooth="false">
+            <image>
+                <Image url="@../images/character_opponent.png" />
+            </image>
+        </ImageView>
+        <ImageView fx:id="opponent1" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="177.0" layoutY="370.0">
+            <image>
+                <Image url="@../images/character_opponent.png" />
+            </image>
+        </ImageView>
+        <ImageView fx:id="opponent7" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="414.0" layoutY="379.0">
+            <image>
+                <Image url="@../images/opponent.png" />
+            </image>
+        </ImageView>
+        <ImageView fx:id="opponent8" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="406.0" layoutY="289.0">
+            <image>
+                <Image url="@../images/character_opponent.png" />
+            </image>
+        </ImageView>
+        <ImageView fx:id="opponent4" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="292.0" layoutY="292.0" smooth="false">
+            <image>
+                <Image url="@../images/character_opponent.png" />
+            </image>
+        </ImageView>
+        <ImageView fx:id="opponent12" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="521.0" layoutY="202.0" smooth="false">
+            <image>
+                <Image url="@../images/character_opponent.png" />
+            </image>
+        </ImageView>
+        <ImageView fx:id="opponent11" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="528.0" layoutY="289.0">
+            <image>
+                <Image url="@../images/opponent.png" />
+            </image>
+        </ImageView>
+        <ImageView fx:id="opponent3" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="298.0" layoutY="378.0">
+            <image>
+                <Image url="@../images/opponent.png" />
+            </image>
+        </ImageView>
+        <ImageView fx:id="opponent5" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="289.0" layoutY="202.0">
+            <image>
+                <Image url="@../images/character_opponent.png" />
+            </image>
+        </ImageView>
+        <ImageView fx:id="opponent13" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="413.0" layoutY="204.0">
+            <image>
+                <Image url="@../images/opponent.png" />
+            </image>
+        </ImageView>
+        <ImageView fx:id="opponent10" accessibleRole="NODE" fitHeight="65.0" fitWidth="80.0" layoutX="520.0" layoutY="378.0" smooth="false">
+            <image>
+                <Image url="@../images/character_opponent.png" />
+            </image>
+        </ImageView>
+        <ImageView fx:id="player" accessibleRole="NODE" fitHeight="86.0" fitWidth="96.0" layoutX="14.0" layoutY="364.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../images/main_character.png" />
+            </image>
+        </ImageView>
+        <Label fx:id="opp1Label" layoutX="175.0" layoutY="365.0" text="Label" />
+        <Label fx:id="opp2Label" layoutX="173.0" layoutY="277.0" text="Label" />
+        <Label fx:id="opp3Label" layoutX="291.0" layoutY="364.0" text="Label" />
+        <Label fx:id="opp4Label" layoutX="293.0" layoutY="275.0" text="Label" />
+        <Label fx:id="opp5Label" layoutX="287.0" layoutY="193.0" text="Label" />
+        <Label fx:id="opp13Label" layoutX="402.0" layoutY="188.0" text="Label" />
+        <Label fx:id="opp7Label" layoutX="406.0" layoutY="365.0" text="Label" />
+        <Label fx:id="opp8Label" layoutX="406.0" layoutY="274.0" text="Label" />
+        <Label fx:id="opp10Label" layoutX="515.0" layoutY="365.0" text="Label" />
+        <Label fx:id="opp11Label" layoutX="516.0" layoutY="275.0" text="Label" />
+        <Label fx:id="opp12Label" layoutX="516.0" layoutY="190.0" text="Label" />
+        <Label fx:id="playerHealthLabel" layoutX="48.0" layoutY="342.0" text="Label" />
+    </children>
+</AnchorPane>

@@ -22,10 +22,6 @@ import java.net.URL;
 import java.util.ResourceBundle;
 
 public class Level1 extends PlayerAndOpponent implements Initializable {
-
-    private Stage stage;
-    private Scene scene;
-    private Parent root;
     @FXML
     protected ImageView player, opponent1, opponent2, opponent3, opponent4, opponent5, opponent6, opponent7, opponent8,
             opponent9, opponent10, opponent11, opponent12, opponent13, opponent14;
