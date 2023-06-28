@@ -11,6 +11,7 @@ public class AudioSingleton {
 
         public static SoundThread getInstance() {
             return instance;
+
         }
     }
 

@@ -36,5 +36,6 @@
             <Font size="20.0" />
          </font></Label>
       <ToggleButton fx:id="toggle_mute" layoutX="56.0" layoutY="167.0" mnemonicParsing="false" onAction="#toggleMute" text="MUTE/UNMUTE" />
+
    </children>
 </AnchorPane>
