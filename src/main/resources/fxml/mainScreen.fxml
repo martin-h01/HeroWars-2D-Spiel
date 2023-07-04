@@ -9,10 +9,6 @@
 
 <AnchorPane maxHeight="456.0" maxWidth="641.0" minHeight="456.0" minWidth="641.0" prefHeight="456.0" prefWidth="641.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Game">
     <children>
-        <Button layoutX="143.0" layoutY="146.0" mnemonicParsing="false" onAction="#switchLevel" prefHeight="67.0" prefWidth="359.0" text="Start Game">
-         <font>
-            <Font size="20.0" />
-         </font></Button>
         <Button layoutX="141.0" layoutY="312.0" mnemonicParsing="false" onAction="#closeApp" prefHeight="67.0" prefWidth="359.0" text="Quit Game">
          <font>
             <Font size="20.0" />
@@ -32,5 +28,10 @@
          </image>
       </ImageView>
       <Button layoutX="583.0" layoutY="403.0" mnemonicParsing="false" onAction="#help" opacity="0.0" prefHeight="46.0" prefWidth="54.0" text="Button" />
+      <Button layoutX="143.0" layoutY="142.0" mnemonicParsing="false" onAction="#switchLevel" prefHeight="67.0" prefWidth="359.0" text="Start Game">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
     </children>
 </AnchorPane>

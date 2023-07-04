@@ -457,7 +457,7 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
                 //wenn alle Label unsichtbar sind, dann heißt es, dass keine Opponents mehr übrig sind und der Spieler entsprechend gewonnen hat
                 //daher wird dann zur nächsten scene geswitcht "victoryLvl1"
                 try {
-                    FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/victory.fxml"));
+                    FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/victory1.fxml"));
                     Parent root = loader.load();
                     Scene scene = new Scene(root);
                     Stage stage = (Stage) player.getScene().getWindow();

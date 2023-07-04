@@ -11,11 +11,11 @@
          <font>
             <Font size="20.0" />
          </font></Button>
-      <Button layoutX="268.0" layoutY="207.0" mnemonicParsing="false" onAction="#switchLevel" prefHeight="70.0" prefWidth="112.0" text="2">
+      <Button layoutX="268.0" layoutY="207.0" mnemonicParsing="false" onAction="#switchLvl2" prefHeight="70.0" prefWidth="112.0" text="2">
          <font>
             <Font size="20.0" />
          </font></Button>
-      <Button layoutX="470.0" layoutY="207.0" mnemonicParsing="false" prefHeight="70.0" prefWidth="112.0" text="3">
+      <Button layoutX="470.0" layoutY="207.0" mnemonicParsing="false" onAction="#switchLvl3" prefHeight="70.0" prefWidth="112.0" text="3">
          <font>
             <Font size="20.0" />
          </font></Button>

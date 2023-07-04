@@ -236,7 +236,7 @@ public class Level2 extends PlayerAndOpponent implements Initializable {
                 int playerHP = Integer.parseInt(playerHealthLabel.getText());
 
                 if (playerHP > opphealth7) {
-
+                    playerHP += opphealth7;
                     playerHealthLabel.setText(Integer.toString(playerHP));
                     opp7Label.setText("0");
                     opp7Label.setVisible(false);
@@ -367,6 +367,21 @@ public class Level2 extends PlayerAndOpponent implements Initializable {
                     } catch (IOException e) {
                         e.printStackTrace();
                     }
+                }
+            }
+            if (!opponent1.isVisible() && !opponent2.isVisible() && !opponent3.isVisible() && !opponent4.isVisible()
+                    && !opponent5.isVisible() && !opponent6.isVisible() && !opponent7.isVisible() && !opponent8.isVisible()
+                    && !opponent9.isVisible() && !opponent10.isVisible() && !opponent11.isVisible())
+            {
+                try {
+                    FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/victory2.fxml"));
+                    Parent root = loader.load();
+                    Scene scene = new Scene(root);
+                    Stage stage = (Stage) player.getScene().getWindow();
+                    stage.setScene(scene);
+                    stage.show();
+                } catch (IOException e) {
+                    e.printStackTrace();
                 }
             }
             double targetX = 20;
