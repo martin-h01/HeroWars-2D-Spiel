@@ -13,7 +13,7 @@
             </font>
         </Text>
         <Button layoutX="67.0" layoutY="228.0" mnemonicParsing="false" onAction="#mainScreen" prefHeight="81.0" prefWidth="135.0" text="Main Menu" />
-        <Button layoutX="252.0" layoutY="228.0" mnemonicParsing="false" prefHeight="81.0" prefWidth="135.0" text="Next Level" />
+        <Button layoutX="252.0" layoutY="228.0" mnemonicParsing="false" onAction="#switchLvl2" prefHeight="81.0" prefWidth="135.0" text="Next Level" />
         <Button layoutX="434.0" layoutY="228.0" mnemonicParsing="false" onAction="#closeApp" prefHeight="81.0" prefWidth="135.0" text="Quit Game" />
     </children>
 </AnchorPane>
