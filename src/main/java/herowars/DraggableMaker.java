@@ -1,6 +1,5 @@
 package herowars;
 
-import javafx.animation.AnimationTimer;
 import javafx.scene.Node;
 
 public class DraggableMaker{
