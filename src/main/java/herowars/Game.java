@@ -77,7 +77,7 @@ public class Game extends start_application{
         log.info("Programm wurde geschlossen");
     }
 
-    //Start Game button
+    //Öffne die Levelauswahl
     public void switchLevel(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/level.fxml"));
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
@@ -86,12 +86,14 @@ public class Game extends start_application{
         stage.show();
         log.info("Levelauswahl wurde aufgerufen");
     }
+
     public void switchLvl1(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/level1.fxml"));
         stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
+        log.info("Level1 wurde gestartet");
 
         scene.setOnKeyPressed(this::handleKeyPress1);
     }
@@ -101,7 +103,7 @@ public class Game extends start_application{
         scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
-
+        log.info("Level2 wurde gestartet");
         scene.setOnKeyPressed(this::handleKeyPress2);
     }
     public void switchLvl3(ActionEvent event) throws IOException {
@@ -110,7 +112,7 @@ public class Game extends start_application{
         scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
-
+        log.info("Level3 wurde gestartet");
         scene.setOnKeyPressed(this::handleKeyPress3);
     }
     public void settings(ActionEvent event) throws IOException {

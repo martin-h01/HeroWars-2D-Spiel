@@ -77,7 +77,7 @@
                 <version>0.0.4</version>
                 <configuration>
                     <launcher>untitleddriver</launcher>
-                    <mainClass>org.example.GuiDriver</mainClass>
+                    <mainClass>herowars.Game</mainClass>
                 </configuration>
             </plugin>
 

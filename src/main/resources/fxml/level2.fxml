@@ -30,7 +30,7 @@
                 <Image url="@../images/character_opponent.png" />
             </image>
         </ImageView>
-        <ImageView fx:id="opponent6" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="416.0" layoutY="380.0">
+        <ImageView fx:id="opponent6" accessibleRole="NODE" fitHeight="60.0" fitWidth="40.0" layoutX="427.0" layoutY="376.0">
             <image>
                 <Image url="@../images/opponent.png" />
             </image>
@@ -50,12 +50,12 @@
                 <Image url="@../images/character_opponent.png" />
             </image>
         </ImageView>
-        <ImageView fx:id="opponent10" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="529.0" layoutY="294.0">
+        <ImageView fx:id="opponent10" accessibleRole="NODE" fitHeight="60.0" fitWidth="40.0" layoutX="539.0" layoutY="291.0">
             <image>
                 <Image url="@../images/opponent.png" />
             </image>
         </ImageView>
-        <ImageView fx:id="opponent3" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="300.0" layoutY="383.0">
+        <ImageView fx:id="opponent3" accessibleRole="NODE" fitHeight="60.0" fitWidth="40.0" layoutX="308.0" layoutY="376.0">
             <image>
                 <Image url="@../images/opponent.png" />
             </image>
@@ -65,7 +65,7 @@
                 <Image url="@../images/character_opponent.png" />
             </image>
         </ImageView>
-        <ImageView fx:id="opponent8" accessibleRole="NODE" fitHeight="62.0" fitWidth="60.0" layoutX="413.0" layoutY="204.0">
+        <ImageView fx:id="opponent8" accessibleRole="NODE" fitHeight="60.0" fitWidth="40.0" layoutX="426.0" layoutY="204.0">
             <image>
                 <Image url="@../images/opponent.png" />
             </image>
@@ -86,10 +86,10 @@
         <Label fx:id="opp4Label" layoutX="293.0" layoutY="275.0" text="Label" />
         <Label fx:id="opp5Label" layoutX="286.0" layoutY="188.0" text="Label" />
         <Label fx:id="opp8Label" layoutX="402.0" layoutY="188.0" text="Label" />
-        <Label fx:id="opp6Label" layoutX="399.0" layoutY="361.0" text="Label" />
+        <Label fx:id="opp6Label" layoutX="401.0" layoutY="361.0" text="Label" />
         <Label fx:id="opp7Label" layoutX="406.0" layoutY="274.0" text="Label" />
         <Label fx:id="opp9Label" layoutX="516.0" layoutY="361.0" text="Label" />
-        <Label fx:id="opp10Label" layoutX="507.0" layoutY="275.0" text="Label" />
+        <Label fx:id="opp10Label" layoutX="515.0" layoutY="275.0" text="Label" />
         <Label fx:id="opp11Label" layoutX="516.0" layoutY="190.0" text="Label" />
         <Label fx:id="playerHealthLabel" layoutX="48.0" layoutY="342.0" text="Label" />
     </children>

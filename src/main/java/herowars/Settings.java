@@ -26,6 +26,7 @@ public class Settings{
     private Slider slider;
     @FXML
     private Label label;
+
     private float originalVolume;
     private float currentVolume;
 
@@ -36,6 +37,7 @@ public class Settings{
         slider.setValue(0.25);
         slider.setBlockIncrement(0.01);
 
+        //Eventhandler für den Schieberegler der Musiklautstärke
         slider.valueProperty().addListener((observableValue, oldValue, newValue) -> {
 
             label.setText(Double.toString(slider.getValue() * 100));
@@ -47,7 +49,7 @@ public class Settings{
 
     }
 
-   @FXML
+   @FXML //ToggleButton um Musik stumm zu schalten
     public void toggleMute(ActionEvent event){
         if (toggle_mute.isSelected()) {
             // Sound stummschalten
@@ -63,7 +65,7 @@ public class Settings{
         }
     }
 
-    //Springt zum Hauptmenu, wenn der Back Button gedrückt wurde
+    //Springt zum Hauptmenü, wenn der "Back" Button gedrückt wurde
     public void goBack(ActionEvent event) throws IOException {
         Parent root = FXMLLoader.load(getClass().getResource("/fxml/mainScreen.fxml"));
         Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();

@@ -6,6 +6,7 @@ public class DraggableMaker{
     private static double mouseAnchorX;
     private static double mouseAnchorY;
 
+    //player_character mit der Maus bewegbar zu machen
     public void makeDraggable(Node node){
 
         node.setOnMousePressed(mouseEvent -> {

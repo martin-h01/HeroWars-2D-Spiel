@@ -19,6 +19,5 @@ module gui {
     requires javafx.media;
 
     opens herowars to javafx.fxml;
-    exports org.example;
     exports herowars;
 }

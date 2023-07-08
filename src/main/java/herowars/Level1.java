@@ -23,14 +23,19 @@ public class Level1 extends PlayerAndOpponent implements Initializable {
     @FXML //IDs aller ImageViews aus der FXML level1
     protected ImageView player, opponent1, opponent2, opponent3, opponent4, opponent5, opponent6, opponent7, opponent8,
             opponent9, opponent10, opponent11, opponent12, opponent13, opponent14;
+
     @FXML //IDs aller Label aus der FXML level1
     protected Label playerHealthLabel, opp1Label, opp2Label, opp3Label, opp4Label, opp5Label, opp6Label, opp7Label, opp8Label,
             opp9Label, opp10Label, opp11Label, opp12Label, opp13Label, opp14Label;
+
     DraggableMaker draggableMaker = new DraggableMaker(); //ermöglicht das ziehen und platzieren des Hauptspielers
+
     private static Logger log = LogManager.getLogger(Level1.class);
+
     public void initialize() {
         draggableMaker.makeDraggable(player);
     } //die Klasse DraggableMaker dem player zuweisen
+
     @FXML
     public void initialize(URL url, ResourceBundle resourceBundle) {
         draggableMaker.makeDraggable(player); //fügt dem Player die Option zu gedraggt zu werden

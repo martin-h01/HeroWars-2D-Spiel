@@ -23,6 +23,7 @@ import java.util.Random;
 import java.util.ResourceBundle;
 
 public class Level2 extends PlayerAndOpponent implements Initializable {
+
     Random r = new Random();
     protected int playerhealth = 65+r.nextInt(35);
 
@@ -33,6 +34,7 @@ public class Level2 extends PlayerAndOpponent implements Initializable {
     protected Label playerHealthLabel, opp1Label, opp2Label, opp3Label, opp4Label, opp5Label,opp6Label, opp7Label,
             opp8Label, opp9Label, opp10Label, opp11Label;
     DraggableMaker draggableMaker = new DraggableMaker();
+
     private static Logger log = LogManager.getLogger(Level1.class);
 
     public void initialize() {

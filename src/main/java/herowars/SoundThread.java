@@ -53,8 +53,4 @@ public class SoundThread implements  Runnable{
     public void setVolumeToDefault() {
         setVolume(0.25f); // Setze die Lautstärke auf 25% anhand einer logarithmischen Skala
     }
-
-
-
-
 }

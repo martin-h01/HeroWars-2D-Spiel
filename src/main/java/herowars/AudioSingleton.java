@@ -7,8 +7,7 @@ public class AudioSingleton {
         // private constructor to avoid client applications using the constructor
         private AudioSingleton(){}
 
-
-        public static SoundThread getInstance() {
+    public static SoundThread getInstance() {
             return instance;
 
         }

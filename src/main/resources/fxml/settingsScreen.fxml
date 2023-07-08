@@ -10,17 +10,17 @@
 
 <AnchorPane fx:id="toggle_bottom" maxHeight="456.0" maxWidth="641.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="456.0" prefWidth="641.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="herowars.Settings">
    <children>
-      <Slider fx:id="slider" layoutX="181.0" layoutY="172.0" prefHeight="14.0" prefWidth="278.0" />
-      <Text layoutX="181.0" layoutY="153.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Music Volume:" wrappingWidth="133.79296875">
+      <Slider fx:id="slider" layoutX="209.0" layoutY="228.0" prefHeight="14.0" prefWidth="278.0" />
+      <Text layoutX="209.0" layoutY="209.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Music Volume:" wrappingWidth="133.79296875">
          <font>
             <Font size="20.0" />
          </font></Text>
-      <Text layoutX="181.0" layoutY="207.0" strokeType="OUTSIDE" strokeWidth="0.0" text="-">
+      <Text layoutX="209.0" layoutY="263.0" strokeType="OUTSIDE" strokeWidth="0.0" text="-">
          <font>
             <Font size="32.0" />
          </font>
       </Text>
-      <Text layoutX="437.0" layoutY="206.0" strokeType="OUTSIDE" strokeWidth="0.0" text="+">
+      <Text layoutX="465.0" layoutY="262.0" strokeType="OUTSIDE" strokeWidth="0.0" text="+">
          <font>
             <Font size="32.0" />
          </font>
@@ -31,11 +31,11 @@
          </font>
       </Text>
       <Button fx:id="goBack" layoutX="24.0" layoutY="25.0" mnemonicParsing="false" onAction="#goBack" text="Back" />
-      <Label fx:id="label" layoutX="317.0" layoutY="131.0" prefHeight="30.0" prefWidth="74.0">
+      <Label fx:id="label" layoutX="346.0" layoutY="186.0" prefHeight="30.0" prefWidth="74.0">
          <font>
             <Font size="20.0" />
          </font></Label>
-      <ToggleButton fx:id="toggle_mute" layoutX="56.0" layoutY="167.0" mnemonicParsing="false" onAction="#toggleMute" text="MUTE/UNMUTE" />
+      <ToggleButton fx:id="toggle_mute" layoutX="56.0" layoutY="223.0" mnemonicParsing="false" onAction="#toggleMute" text="MUTE/UNMUTE" />
 
    </children>
 </AnchorPane>

@@ -41,7 +41,9 @@ public class Level3 extends PlayerAndOpponent implements Initializable {
     @FXML
     protected Label playerHealthLabel, opp1Label, opp2Label, opp3Label, opp4Label, opp5Label,opp6Label, opp7Label,
             opp8Label, opp9Label, opp10Label;
+
     DraggableMaker draggableMaker = new DraggableMaker();
+
     private static Logger log = LogManager.getLogger(Level1.class);
     public void initialize() {
         draggableMaker.makeDraggable(player);
