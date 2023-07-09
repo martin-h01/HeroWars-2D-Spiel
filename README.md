@@ -4,5 +4,5 @@
 
 ## Wo startet man das Spiel im Projekt?
 
-Im Package herowars ist die Game - Klasse die Startklasse, um das Programm zu starten.
+Im Package herowars lautet die Klasse, um das Programm zu starten "start_application" 
 
