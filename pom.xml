@@ -77,7 +77,7 @@
                 <version>0.0.4</version>
                 <configuration>
                     <launcher>untitleddriver</launcher>
-                    <mainClass>herowars.Game</mainClass>
+                    <mainClass>herowars.start_application</mainClass>
                 </configuration>
             </plugin>
 
